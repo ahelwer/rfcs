@@ -1,0 +1,13 @@
+Severity, Code, Name, Parameters, Short Description
+Error,    4200, SYMBOL_UNDEFINED, [symbol name], An undefined identifier is referenced.
+Error,    4201, SYMBOL_REDEFINED, [symbol name], A previously-defined identifier is defined again.
+Error,    4202, BUILT_IN_SYMBOL_REDEFINED, [symbol name], A built-in TLA⁺ operator is defined again.
+Error,    4203, OPERATOR_NAME_INCOMPLETE, [], A named INSTANCE definition is referred to directly instead of a definition within the instantiated module.
+Error,    4204, OPERATOR_GIVEN_INCORRECT_NUMBER_OF_ARGUMENTS, [operator name; expected arg count; actual arg count], An operator is called with the wrong number of arguments.
+Error,    4205, OPERATOR_LEVEL_CONSTRAINTS_EXCEEDED, [operator name; arg index; max level; arg level], An argument given to an operator exceeds the operator's level constraints.
+Error,    4206, ASSUMPTION_IS_NOT_CONSTANT, [], The expression of an ASSUME statement has non-constant level.
+Error,    4220, MODULE_FILE_CANNOT_BE_FOUND, [module name], An imported TLA⁺ module (or the top-level module) cannot be located by name.
+Error,    4221, MODULE_NAME_DIFFERENT_FROM_FILE_NAME, [filename module name; actual module name], The name of the top-level module in a file differs from the name of the file.
+Error,    4222, MODULE_DEPENDENCIES_ARE_CIRCULAR, [importing module name; imported module name], The tree of imported modules contains a cycle.
+Error,    4223, MODULE_REDEFINED, [importing module name; imported module name], Two distinct modules with the same name are imported into the same module.
+Error,    4224, EXTENDED_MODULE_SYMBOL_UNIFICATION_CONFLICT, 
